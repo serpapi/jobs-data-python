@@ -1,0 +1,3 @@
+serpapi
+pandas
+python-dotenv
